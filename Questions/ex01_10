@@ -1,0 +1,18 @@
+# 문제 1.
+
+# print("홍길동")
+# print("홍 길 동")
+# print("홍  길  동")
+
+# 문제 2.
+
+# print("홍길동\n홍 길 동\n홍  길  동")
+
+# 문제 3.
+
+# 문제 4.
+# name = "홍길동"
+# age = 20
+# address = "seoul"
+
+# print('{}, {}, {}'.format(name, age, address))
